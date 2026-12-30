@@ -1,0 +1,7 @@
+Source/obj/
+Source/out/
+*.pdb
+*.bak
+*.bak-*
+*.tmp
+*.log
