@@ -76,4 +76,4 @@ A companion/character enhancement mod for *Mount & Blade II: Bannerlord* (*War o
 - 使用 [MIT License](LICENSE) 开源。
 - 感谢 **Dell'arte della Guerra** 制作团队。
 
-### 为了白玫瑰，前进！
+### 前进！为了白玫瑰！
